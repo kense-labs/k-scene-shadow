@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 阴影贴图深度比较与偏移防自阴影(Shadow Acne)判定器，校验贴图尺寸与 [0,1000] 深度域。",
+  "domain": "片元深度、阴影贴图深度、偏移值与分辨率共 24 组阴影深度验证。",
+  "mutant": [
+    "    let lit = (req.frag_depth - req.bias) <= req.shadow_depth;",
+    "    let lit = req.frag_depth <= req.shadow_depth;"
+  ]
+}
