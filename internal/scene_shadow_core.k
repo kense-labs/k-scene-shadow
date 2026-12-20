@@ -1,4 +1,4 @@
-namespace core;
+namespace scene_shadow_core;
 
 import std;
 

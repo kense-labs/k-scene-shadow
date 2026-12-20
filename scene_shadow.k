@@ -1,7 +1,7 @@
 namespace scene_shadow;
 
 import std;
-import .internal.core;
+import .internal.scene_shadow_core;
 
 struct ShadowQuery {
     map_res:      i64 = 1024,
@@ -25,7 +25,7 @@ fn shadow_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn render_depth(req: ShadowQuery&) -> ShadowResult {
-    if !core::valid_shadow_res(req.map_res) {
+    if !scene_shadow_core::valid_shadow_res(req.map_res) {
         return ShadowResult { ok: false, rc: 1, .. };
     }
     if req.frag_depth < 0 || req.frag_depth > 1000 || req.shadow_depth < 0 || req.shadow_depth > 1000 || req.bias < 0 || req.bias > 100 {
