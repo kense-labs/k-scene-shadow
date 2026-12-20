@@ -1,6 +1,6 @@
 # k-scene-shadow
 
-K1497 · 阴影贴图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1497 · 阴影贴图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 阴影贴图深度比较与偏移防自阴影(Shadow Acne)判定器，校验贴图尺寸与 [0,1000] 深度域。
 
@@ -11,7 +11,7 @@ K1497 · 阴影贴图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import scene_shadow;`：
 
 ```sh
-k add kense-labs/k-scene-shadow --version "^0.1.0"
+k add kense-labs/k-scene-shadow --version "^0.1.1"
 k lock
 k audit
 ```
