@@ -17,14 +17,14 @@ struct ShadowResult {
     delta: i64  = 0,
 }
 
-fn shadow_diagnostic(rc: i64) -> const u8[:] {
+inline fn shadow_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_shadow_map_resolution"; }
     if rc == 2 { return "depth_or_bias_out_of_range"; }
     return "unknown_error";
 }
 
-fn render_depth(req: ShadowQuery&) -> ShadowResult {
+inline fn render_depth(req: ShadowQuery&) -> ShadowResult {
     if !scene_shadow_core::valid_shadow_res(req.map_res) {
         return ShadowResult { ok: false, rc: 1, .. };
     }
